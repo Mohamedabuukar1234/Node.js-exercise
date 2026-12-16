@@ -17,7 +17,8 @@ app.get('/', (req, res) => {
 
 // GET BOOK BY ID
 app.get('/books/:id', (req, res) => {
-  const book = books.find(b => b.id === Number(req.params.id));
+  const book = books.find(b => b.id === 
+    (req.params.id));
 
   if (!book) {
     return res.status(404).send("Book not found");
